@@ -1,5 +1,9 @@
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap");
 
+html {
+  scroll-behavior: smooth;
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -8,9 +12,33 @@
   color: #243e63;
 }
 
+/* head {
+  display: none;
+} */
+
 body {
   max-width: 100vw;
   overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  display: inline;
+}
+
+h1 {
+  font-size: 48px;
+  color: #1a202c;
+  line-height: 1.25;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+img {
+  width: 100%;
 }
 
 .row {
@@ -41,21 +69,45 @@ main {
   margin-bottom: 96px;
 }
 
+button {
+  cursor: pointer;
+}
+
 /* 
 
 NAVBAR ↓
 
 */
 
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
 nav {
   display: flex;
   padding-top: 32px;
 }
 
+/* .row .nav__row{
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;margin: 0 auto;
+} */
 .nav__row {
   display: flex;
   justify-content: space-between;
 }
+
+/* .row {
+  width: 100%;
+  max-width: 1280ox;
+  margin: 0 auto;
+} */
 
 .nav__logo {
   display: flex;
@@ -64,6 +116,83 @@ nav {
   padding-bottom: 4px;
 }
 
+.nav__logo--img {
+  height: 40px;
+  width: 40px;
+}
+
+.nav__logo--title {
+  font-weight: 900;
+  font-size: 24px;
+  margin-left: 12px;
+  padding-bottom: 2px;
+  letter-spacing: 0.6px;
+}
+
+.nav__links {
+  display: flex;
+  align-items: center;
+  padding-bottom: 2px;
+}
+
+.nav__link {
+  font-size: 14px;
+  font-weight: 600;
+  padding-top: 4px;
+  letter-spacing: 0.35px;
+  position: relative;
+  border-bottom: 2px solid transparent;
+  transition: 300ms;
+  margin: 0px 24px;
+}
+
+.nav__link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  width: 100%;
+  background: #6415ff;
+  transition: all 300ms ease;
+  opacity: 0;
+}
+
+.nav__link:hover::after {
+  opacity: 1;
+  /* border-bottom: 1px solid; */
+}
+
+.login {
+  margin-left: 48px;
+}
+
+.nav__link--primary {
+  margin: 0;
+  padding: 10px 32px;
+  margin-top: 2px;
+  border-radius: 9999px;
+  background-color: #6415ff;
+  line-height: 1.5;
+  color: #fff;
+  border: none;
+  width: auto;
+  transition: all 300ms ease;
+}
+
+/* To remove underline under sign up button */
+.nav__link--primary::after {
+  content: "";
+  width: 0;
+  height: 0;
+}
+
+/* To make sign up button highlight when hovering */
+.nav__link--primary:hover {
+  background-color: #5011cc;
+  color: #fff;
+}
+/* ended video @ 26:02 on 12-3-2026 */
 .btn__menu {
   display: none;
   background: transparent;
@@ -142,6 +271,91 @@ header .row {
   display: flex;
   align-items: center;
   justify-content: space-between;
+}
+
+.header__description {
+  width: 40%;
+}
+
+.header__description--para {
+  margin: 32px 0;
+}
+
+.header__email {
+  width: 100%;
+  max-width: 448px;
+  height: 68px;
+  position: relative;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.header__email--input {
+  width: 100%;
+  border-radius: 500px;
+  border: 2px solid #e5e7eb;
+  padding: 20px 192px 20px 32px;
+  color: #243e63;
+  font-size: 16px;
+  font-weight: 500;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  z-index: 1;
+  transition: border-color 300ms;
+}
+
+.header__email--input:hover {
+  border-color: #a0aec0;
+}
+
+.header__email--input:focus,
+.header__email--input:active {
+  outline: none;
+  border-color: #6415ff;
+}
+
+.header__email--btn {
+  z-index: 2;
+  margin: 8px;
+  height: calc(100% - 16px);
+  border-radius: 500px;
+  width: 160px;
+  border: none;
+  background-color: #6415ff;
+  color: #fff;
+  font-weight: 700;
+  font-size: 16px;
+  transition: all 300ms ease;
+}
+
+.header__email--btn:hover {
+  background-color: #3c0d99;
+
+}
+
+.header__customers--title {
+  margin-top: 80px;
+  color: #a0aec0;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.6;
+}
+
+.header__customers {
+  margin-top: 16px;
+  padding-right: 128px;
+  opacity: 0.5;
+}
+
+.header__img--wrapper {
+  width: calc(100% - 40%);
+}
+
+.header__img {
+  width: 100%;
+  max-width: 768px;
 }
 
 /* 
@@ -256,6 +470,9 @@ MOBILE RESPONSIVENESS ↓
 }
 
 @media (max-width: 1024px) {
+  .nav__links {
+    display: none;
+  }
   .btn__menu {
     display: block;
   }
