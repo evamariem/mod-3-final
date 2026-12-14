@@ -247,13 +247,79 @@ nav {
 }
 
 .btn__menu--svg:hover {
-  filter: invert(26%) sepia(94%) saturate(7476%) hue-rotate(261deg) brightness(94%) contrast(115%);
+  filter: invert(26%) sepia(94%) saturate(7476%) hue-rotate(261deg)
+    brightness(94%) contrast(115%);
 }
-
 
 .btn__menu--close {
-  
+  position: fixed;
+  top: 24px;
+  right: 18px;
 }
+
+.menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 378px;
+  margin: 24px 16px;
+  padding: 32px;
+  background-color: #fff;
+  border: 1px solid rgb(229, 231,235);
+  border-radius: 8px;
+  z-index: 4;
+  visibility: hidden;
+  opacity: 0;
+  transform: translateX(300%);
+  transition: all 300ms ease;
+}
+
+.menu--open {
+  max-height: 100vh;
+  overflow-y: hidden;
+}
+
+.menu--open .menu {
+  visibility: visible;
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.menu__links {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.menu__link {
+  color: #1a202c;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.5;
+  margin: 8px 0;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+}
+
+.menu__link--primary {
+  color: #f7fafc;
+  padding: 12px 32px;
+  background: #6415ff;
+  border-radius: 500px;
+  border: none;
+}
+
+/* SECOND ONE BUT THE SAME ON EXAMPLE WEBSITE*/
+.btn__menu--close {
+  position: fixed;
+  top: 24px;
+  right: 18px;
+}
+
+/* END of NAVIGATION */
 
 /* .row .nav__row{
   width: 100%;
@@ -270,13 +336,13 @@ nav {
   margin: 0 auto;
 } */
 
-.nav__links {
+/* .nav__links {
   display: flex;
   align-items: center;
   padding-bottom: 2px;
-}
+} */
 
-.nav__link {
+/* .nav__link {
   font-size: 14px;
   font-weight: 600;
   padding-top: 4px;
@@ -285,9 +351,9 @@ nav {
   border-bottom: 2px solid transparent;
   transition: 300ms;
   margin: 0px 24px;
-}
+} */
 
-.nav__link::after {
+/* .nav__link::after {
   content: "";
   position: absolute;
   left: 0;
@@ -297,18 +363,18 @@ nav {
   background: #6415ff;
   transition: all 300ms ease;
   opacity: 0;
-}
+} */
 
-.nav__link:hover::after {
+/* .nav__link:hover::after {
   opacity: 1;
-  /* border-bottom: 1px solid; */
-}
+  border-bottom: 1px solid;
+} */
 
-.login {
+/* .login {
   margin-left: 48px;
-}
+} */
 
-.nav__link--primary {
+/* .nav__link--primary {
   margin: 0;
   padding: 10px 32px;
   margin-top: 2px;
@@ -319,42 +385,36 @@ nav {
   border: none;
   width: auto;
   transition: all 300ms ease;
-}
+} */
 
 /* To remove underline under sign up button */
-.nav__link--primary::after {
+/* .nav__link--primary::after {
   content: "";
   width: 0;
   height: 0;
-}
+} */
 
 /* To make sign up button highlight when hovering */
-.nav__link--primary:hover {
+/* .nav__link--primary:hover {
   background-color: #5011cc;
   color: #fff;
-}
+} */
 /* ended video @ 26:02 on 12-3-2026 */
-.btn__menu {
+/* .btn__menu {
   display: none;
   background: transparent;
   border: none;
   transition: all 300ms ease;
-}
+} */
 
-.btn__menu--svg:hover {
+/* .btn__menu--svg:hover {
   filter: invert(26%) sepia(94%) saturate(7476%) hue-rotate(261deg)
     brightness(94%) contrast(115%);
-}
+} */
 
-.menu__links {
-  width: 100%;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
 
-.modal {
+
+/* .modal {
   position: fixed;
   top: 0;
   left: 0;
@@ -370,17 +430,17 @@ nav {
   opacity: 0;
   transform: translateX(300%);
   transition: all 300ms ease;
-}
+} */
 
-.modal__links {
+/* .modal__links {
   width: 100%;
   height: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
-}
+} */
 
-.modal__link {
+/* .modal__link {
   color: #1a202c;
   font-size: 18px;
   font-weight: 600;
@@ -388,27 +448,27 @@ nav {
   margin: 8px 0;
   padding-bottom: 4px;
   border-bottom: 2px solid transparent;
-}
+} */
 
-.modal__link--primary {
+/* .modal__link--primary {
   color: #f7fafc;
   padding: 12px 32px;
   background: #6415ff;
   border-radius: 500px;
   border: none;
-}
+} */
 
-.menu--open .modal {
+/* .menu--open .modal {
   visibility: visible;
   opacity: 1;
   transform: translateX(0);
-}
+} */
 
-.btn__menu--close {
+/* .btn__menu--close {
   position: fixed;
   top: 24px;
   right: 18px;
-}
+} */
 
 /* 
 
