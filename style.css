@@ -664,7 +664,7 @@ QUALITY WORK ↓
 */
 
 
-/* NEED TO FIND WHATS WRONG */
+/* NEED TO FIND WHATS WRONG(grid) */
 
 #quality .row {
   display: flex;
@@ -691,17 +691,39 @@ QUALITY WORK ↓
   width: 50%;
 }
 
-.quality__img-wrapper {
+.quality__img--wrapper {
+  display: flex;
+  position: relative;
+  border-radius: 4px;
+  border: 1px solid rgb(229, 231,235);
+  margin: 0 56px;
+  z-index: 1;
+}
+
+/* .quality__img-wrapper {
   border-radius: 4px;
   border: 1px solid rgb(229, 231,235);
   position: relative;
   margin: 0 56px;
-  z-index: 2;
+  z-index: 1;
   display: flex;
-}
+} */
 
 .quality__grid {
+  position: absolute;
+  bottom: -100px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 10rem;
+  height: 10rem;
+  opacity: 0.8;
+  z-index: -10;
+  color: rgb(100, 21, 255);
+  fill: currentColor;
+}
+/* .quality__grid {
   transform: translateX(50%) translateY(50%) scaleX(1) scaleY(1);
+  transform: (50%, 50%);
   width: 80px;
   height: 80px;
   position: absolute;
@@ -712,16 +734,18 @@ QUALITY WORK ↓
   color: rgba(100, 21, 255, var(--tw-text-opacity));
   z-index: 0;
   display: block;
-}
+} */
 
 .quality__img {
+  position: relative;
   z-index: 1;
 }
 
 
 /* 
 
-STEPS ↓
+STEPS
+(NEED TO FIX COLUMNS) ↓
 
 */
 
@@ -729,6 +753,76 @@ STEPS ↓
   display: flex;
   justify-content: space-between;
   align-items: center;
+}
+
+.steps__img--wrapper {
+  display: flex;
+  position: relative;
+}
+
+.steps__description, .steps__img--wrapper {
+  width: 50%;
+}
+
+.steps__img {
+  z-index: 2;
+}
+
+.steps__description {
+    width: 50%;
+  display: flex;
+  flex-direction: column;
+  padding: 32px 0;
+  padding-left: 64px;
+}
+
+.steps {
+  display: flex;
+  align-items: flex-start;
+  margin-top: 32px;
+}
+
+.step__number {
+  color: #cbd5e0;
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.step__description {
+  
+  display: flex;
+  flex-direction: column;
+  margin-left: 24px;
+  max-width: 320px;
+}
+
+.step__title {
+  font-weight: 600;
+  font-size: 20px;
+  color: #243e63;
+  line-height: 1;
+}
+
+.seps__para {
+  font-size: 14px;
+  color: #718096;
+  margin-top: 12px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.steps__grid {
+  position: absolute;
+  bottom: -100px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 10rem;
+  height: 10rem;
+  opacity: 0.8;
+  z-index: -10;
+  color: rgb(100, 21, 255);
+  fill: currentColor;
 }
 
 /* 
