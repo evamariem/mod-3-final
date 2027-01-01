@@ -661,8 +661,6 @@ QUALITY WORK ↓
 
 */
 
-/* NEED TO FIND WHATS WRONG(grid) */
-
 #quality .row {
   display: flex;
   justify-content: space-between;
@@ -697,30 +695,8 @@ QUALITY WORK ↓
   z-index: 1;
 }
 
-/* .quality__img-wrapper {
-  border-radius: 4px;
-  border: 1px solid rgb(229, 231,235);
-  position: relative;
-  margin: 0 56px;
-  z-index: 1;
-  display: flex;
-} */
-
 .quality__grid {
-  position: absolute;
-  bottom: -100px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 10rem;
-  height: 10rem;
-  opacity: 0.8;
-  z-index: -10;
-  color: rgb(100, 21, 255);
-  fill: currentColor;
-}
-/* .quality__grid {
   transform: translateX(50%) translateY(50%) scaleX(1) scaleY(1);
-  transform: (50%, 50%);
   width: 80px;
   height: 80px;
   position: absolute;
@@ -731,7 +707,7 @@ QUALITY WORK ↓
   color: rgba(100, 21, 255, var(--tw-text-opacity));
   z-index: 0;
   display: block;
-} */
+}
 
 .quality__img {
   position: relative;
